@@ -5,3 +5,4 @@
 | Nov 2nd 2022| Continued reading on PLAID (way to organize plates to minimize plate effects), CLUE (where data is coming from) and EffectiveNets. Read through Tian's code and looked at transcriptomics data sent to me by Phil. |8 |
 | Nov 3rd 2022| Got into Google Groups, worked on initial presentation explaining what the first part of the project is about, investigated the compound data set available to me, sent questions regarding cloning and access to Phil. | 8|
 | Nov 4th 2022| Introduction to conformal prediction, transfer learning papers. Worked on powerpoint showing graphical representation of what I am going to be doing. Need to finish that| 8|
+| Nov 6th 2022| Worked on presentation, last part where I go through assessment left. Ask about card access during the weekend|2|
