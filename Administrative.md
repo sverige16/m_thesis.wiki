@@ -6,3 +6,5 @@
 | Nov 3rd 2022| Got into Google Groups, worked on initial presentation explaining what the first part of the project is about, investigated the compound data set available to me, sent questions regarding cloning and access to Phil. | 8|
 | Nov 4th 2022| Introduction to conformal prediction, transfer learning papers. Worked on powerpoint showing graphical representation of what I am going to be doing. Need to finish that| 8|
 | Nov 6th 2022| Worked on presentation, last part where I go through assessment left. Ask about card access during the weekend|2|
+| Nov 7th 2022| MMM, Meeting with Phil discussing access to various documents, how to clone. Trying to recreate Tian's results. Finished presentation for my project. Continue to try to recreate Tian's project, ask about access to images and access to cloning and pushing to Ola. If it goes well, start reorganizing with Pytorch.|8|
+
