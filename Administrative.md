@@ -7,4 +7,5 @@
 | Nov 4th 2022| Introduction to conformal prediction, transfer learning papers. Worked on powerpoint showing graphical representation of what I am going to be doing. Need to finish that| 8|
 | Nov 6th 2022| Worked on presentation, last part where I go through assessment left. Ask about card access during the weekend|2|
 | Nov 7th 2022| MMM, Meeting with Phil discussing access to various documents, how to clone. Trying to recreate Tian's results. Finished presentation for my project. Continue to try to recreate Tian's project, ask about access to images and access to cloning and pushing to Ola. If it goes well, start reorganizing with Pytorch.|8|
+| Nov 8th 2022| Fixed being able to access GitHub access. Read paper Morphology and Gene Expession from Carpenter-Singh. Looked into LINCS data, with the plan to look into Transcriptomics data tomorrow. Meeting with Phil were he explained a bit what was going on with Tian's code. |8|
 
