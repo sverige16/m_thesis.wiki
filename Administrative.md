@@ -12,3 +12,5 @@
 | Nov 10th 2022| Reading through Tian's code and trying to understand how it works. Getting used to Tensorflow environment and some of the functions used to scale pictures, load up pictures, batches etc.  |8|
 | Nov 11th 2022| Created function that creates a npy matrix with links to images converted to binary. But it looks like Tian created a super large matrix that may not be ideal. Waiting to hear back in order to continue to understand code. Looking at Pytorch introduction to get better idea of how to work in that environment. Goals for weekend: look at pytorch beginner series, add myself to the website, read learning representations for image-based profiling for perturbations.|8|
 | Nov 14th 2022| Created dictionaires with labels and partitions. Finished looking at Pytorch meeting. Started implementing Pytorch and data generators. Tried to find out how to access images. Tomorrow, implement using pytorch set-up for images|8|
+| Nov 15th 2022| Trying to recreate the image-based portion of the model in Pytorch. Difficulties with the implementing Effectivenet and then understanding how Tian flattened. Will continue to work on this tomorrow |8|
+
