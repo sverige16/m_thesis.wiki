@@ -17,4 +17,7 @@
 | Nov 17th 2022| Worked on understanding PyTorch at a deeper level by reading a book on PyTorch. Need to continue working on this.  |8|
 | Nov 26th  2022| Worked on writing project plan 2.0  |3.5|
 | Nov 27th 2022| Worked on writing project plan 2.0  |2|
+| Nov 28th 2022| Worked on writing project plan 2.0 and prepared for presentation today.  |11|
+| Nov 29th 2022| Must finish writing project plan 2.0.  |11|
+
 
