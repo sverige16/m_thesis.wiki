@@ -18,6 +18,12 @@
 | Nov 26th  2022| Worked on writing project plan 2.0  |3.5|
 | Nov 27th 2022| Worked on writing project plan 2.0  |2|
 | Nov 28th 2022| Worked on writing project plan 2.0 and prepared for presentation today.  |11|
-| Nov 29th 2022| Must finish writing project plan 2.0.  |9|
+| Nov 29th 2022| Finished writing project plan 2.0. Sent it off to Phil to get feedback.  |9|
+| Nov 30th 2022| Fixed feedback from project plan. Worked on reading PyTorch introduction book |8|
+| Dec 1st 2022| Finishing reviewing PyTorch coding book. |8|
+
+
+
+
 
 
