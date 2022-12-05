@@ -22,7 +22,8 @@
 | Nov 30th 2022| Fixed feedback from project plan. Worked on reading PyTorch introduction book |8|
 | Dec 1st 2022| Finishing reviewing PyTorch coding book. |8|
 | Dec 2nd 2022| Worked on getting the image representation to work in PyTorch. Made headway in getting training to occur, but loss keeps going up. Fix this. Also need to make it look nice. Also, shuffling of the indices works as well. Biggest goal is understanding why loss is increasing.|10|
-
+| Dec 4st 2022| Wrote to Lena about waiting for a response from C. Wählby. Listened to lectures discussing accessing LINCS data |2|
+| Dec 5th 2022|  ||
 
 
 
