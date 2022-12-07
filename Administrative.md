@@ -25,6 +25,9 @@
 | Dec 4st 2022| Wrote to Lena about waiting for a response from C. Wählby. Listened to lectures discussing accessing LINCS data |2|
 | Dec 5th 2022| Wrote to Carolina and reminded her to give feedback. Write back tomorrow answering her questions. Continued working on image pipeline, functioning validation and training loop. Need to assess growing or shrinking loss over x number of epochs. Looked at videos on LINCS data|9.5|
 | Dec 6th 2022| Fixed detailed project plan from feedback given by Carolina. Added one_hot_encoding and accuracy visualization. Testing why loss is so low and and improving so slowly. Batch numbers also seem suspect. Not happy about constructs either|8.5|
+| Dec 7th 2022| Discussion on GPUs and why it wasn't working on my computer. Fixed now. Applying t_mux so that I can run things overnight. Started working on the chemical model. |8
+|
+
 
 
 
