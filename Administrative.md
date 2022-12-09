@@ -27,6 +27,8 @@
 | Dec 6th 2022| Fixed detailed project plan from feedback given by Carolina. Added one_hot_encoding and accuracy visualization. Testing why loss is so low and and improving so slowly. Batch numbers also seem suspect. Not happy about constructs either|8.5|
 | Dec 7th 2022| Discussion on GPUs and why it wasn't working on my computer. Fixed now. Applying t_mux so that I can run things overnight. Started working on the chemical model. |9|
 | Dec 8th 2022| T_mux run didn't work overnight. Went down in the number of workers, seems to have be working but has already taken more than 9 hrs. Maybe too many epochs? Looked at Ovidiu's half time presentation. Got VS Code up and running on my local computer and connected to the server via a pod. Finished taking notes on the relevant LINCS data tutorial.  |8|
+| Dec 9th 2022| Definitely a functioning model for Chemical structure, almost a little too good. Worried that I might have messed up something up. Fixed both models so that they can be run as python scripts, and added so that I save the model with lowest Validation loss. Increased batch size to get a better average, hopefully smooth out the variation.  |8.5|
+
 
 
 
