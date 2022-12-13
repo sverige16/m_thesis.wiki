@@ -30,7 +30,7 @@
 | Dec 9th 2022| Definitely a functioning model for Chemical structure, almost a little too good. Worried that I might have messed up something up. Fixed both models so that they can be run as python scripts, and added so that I save the model with lowest Validation loss. Increased batch size to get a better average, hopefully smooth out the variation.  |8.5|
 | Dec 11th 2022| Fixed up chemical structure .py document to save model, produce graphs that are relevant to analyzing performance. Continue tomorrow with fixing work on image model, understanding why chemical structure model is so high, and combining the two models into one. |2.5|
 | Dec 12th 2022| Worked on incorporating classification_report and confusion matrix, produced automatically from the test set. Also worked on Jupyter notebook that can automatically load the latest graphs, reports being produced. Not complete though |8|
-
+| Dec 13th 2022| Updated paths for my directories to make it easier to follow. Jupyter notebooks now work though. Need to think of a clever way to not use potential test data to (manual.seed is a short term option for generators) to train global model. Worked on combining the two models into one, generators functioning, completing it tomorrow hoepfully. |`0|
 
 
 
