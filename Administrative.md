@@ -32,6 +32,9 @@
 | Dec 12th 2022| Worked on incorporating classification_report and confusion matrix, produced automatically from the test set. Also worked on Jupyter notebook that can automatically load the latest graphs, reports being produced. Not complete though |8|
 | Dec 13th 2022| Updated paths for my directories to make it easier to follow. Jupyter notebooks now work though. Need to think of a clever way to not use potential test data to (manual.seed is a short term option for generators) to train global model. Worked on combining the two models into one, generators functioning, completing it tomorrow hoepfully. |10|
 | Dec 14th 2022| Having functional joint model. Did massive clean up and converted certain code blocks into functions. Now need to optimize models in order to replicate the results Tian got.|8|
+| Dec 15th 2022| Working on combining the two models. Talked to Phil about understanding why my models were different from Tian's. Nothing super obvious, but got some ideas to test. |5|
+| Dec 16/17th 2022| Troubleshooting trying to figure out why my results for the Chemical Structure model are so different to Tian results. Successfully found it by eliminating repetitive elements in the total database (from 12000 to 235) and putting model into eval() mode for training. |5|
+| Dec 18th 2022| Finished up fixing the chemical structure model. Reading some of the papers related to transcriptomics and looking at what type of models they used. |5|
 
 
 
