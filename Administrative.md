@@ -35,6 +35,7 @@
 | Dec 15th 2022| Working on combining the two models. Talked to Phil about understanding why my models were different from Tian's. Nothing super obvious, but got some ideas to test. |5|
 | Dec 16/17th 2022| Troubleshooting trying to figure out why my results for the Chemical Structure model are so different to Tian results. Successfully found it by eliminating repetitive elements in the total database (from 12000 to 235) and putting model into eval() mode for training. |5|
 | Dec 18th 2022| Finished up fixing the chemical structure model. Reading some of the papers related to transcriptomics and looking at what type of models they used. |5|
+| Dec 19th 2022| Looked at the type of transcriptomics data that I could incorporate into my model. Spent unsuccessful time trying to figure out why my joint model has such a high validation score. Needs to be finished before working on transcriptomics part. Successfully got extra space to store my eventual transcriptomics data. |8.5|
 
 
 
