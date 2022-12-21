@@ -37,6 +37,7 @@
 | Dec 18th 2022| Finished up fixing the chemical structure model. Reading some of the papers related to transcriptomics and looking at what type of models they used. |5|
 | Dec 19th 2022| Looked at the type of transcriptomics data that I could incorporate into my model. Spent unsuccessful time trying to figure out why my joint model has such a high validation score. Needs to be finished before working on transcriptomics part. Successfully got extra space to store my eventual transcriptomics data. |8.5|
 | Dec 20th 2022| Worked on fixing the index problem that resulted in the sharing of validation and test data with the training data. Ran the models to completion to see overall performance. Performance of CStructure better compared to previous, could compare to previous to see if its because of the extra layer. Started downloading transcriptomics data to scratch disk and figuring out how to parse the data from that. |8|
+| Dec 21th 2022| Working on mining the meta data of the Transcriptomics data to assess if we have enough data for transcriptomics data with correct dosage to perform the experiments that we wanted to do after a meeting with Phil. It didn't look promising. Meta data analysis almost completed, need to finish up to see number of compounds for each of the MoAs.|8|
 
 
 
