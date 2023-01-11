@@ -41,6 +41,10 @@
 | Jan 4th 2023| Cleaned up the mining of the meta data for the clue transcriptomics data. Finished except for checking for enantiomers. Started looking at Kaggle Models for MoA prediction, looking further into that tomorrow.|7|
 | Jan 5th 2023| Added investigation into enantiomers and did some data exploration related to number of transcriptomes related to different cell lines and dosages.|8.25|
 | Jan 6th 2023| Created functions to more easily mine number of transcriptomes/compounds per MoA class. Created powerpoint summarizing what LINCS data is and why it is useful|7.75|
+| Jan 9th 2023| Read articles on Proteomics data and where we could get more CP and gene expression data (Sick) |5|
+| Jan 10th 2023| Looked up different types of proteomics data available and presented number of transcriptomics data we have for our compounds. Presented into to Phil. |5|
+| Jan 11th 2023| Sent mejl to Proteomics paper asking for better meta data. Meeting with Jordi and Ola and Phil discussing next steps since we don't have enough profiles for the cell line. Looking into winning Kaggle solutions. Very difficult, but created a plan to go forward to first test differences between cell lines and gene expression profiles and then implement one of easier single model solutions|7|
+
 
 
 
