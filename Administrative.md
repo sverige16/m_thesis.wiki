@@ -44,7 +44,7 @@
 | Jan 9th 2023| Read articles on Proteomics data and where we could get more CP and gene expression data (Sick) |5|
 | Jan 10th 2023| Looked up different types of proteomics data available and presented number of transcriptomics data we have for our compounds. Presented into to Phil. |5|
 | Jan 11th 2023| Sent mejl to Proteomics paper asking for better meta data. Meeting with Jordi and Ola and Phil discussing next steps since we don't have enough profiles for the cell line. Looking into winning Kaggle solutions. Very difficult, but created a plan to go forward to first test differences between cell lines and gene expression profiles and then implement one of easier single model solutions|7|
-
+| Jan 12th 2023| Worked on making extracting GCTX profiles by working on an example provided by CMAP. Received an email response from Steven Gygi, did not have proper meta_data. Writing back tomorrow. |9|
 
 
 
