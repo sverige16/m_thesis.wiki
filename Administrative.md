@@ -47,6 +47,7 @@
 | Jan 12th 2023| Worked on making extracting GCTX profiles by working on an example provided by CMAP. Received an email response from Steven Gygi, did not have proper meta_data. Writing back tomorrow. |9|
 | Jan 13th 2023| Looked at correlation measurements of various transcriptomic profiles across cell lines. Then created a function that perform it for many different MoAs. Stuck with what to do with info, such as thresholding etc. Now looking at 2nd place Kaggle competition winner adapted by Carpenter group. Need to SSH entire repository and then try to understand/get individual models to work.|8|
 | Jan 16th 2023| Working on a creating functional KNN for my transcriptomics data. Completed data splitting, but may want to skip the second split in favor of 5 cross-fold validation. Need to finishing working on torch.dataset. |8|
+| Jan 17th 2023| Continued working on a creating functional KNN for my transcriptomics data. Torch.dataset and data_loader is ready to be used, but KNN is a work in progress still |8|
 
 
 
