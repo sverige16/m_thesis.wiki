@@ -49,6 +49,8 @@
 | Jan 16th 2023| Working on a creating functional KNN for my transcriptomics data. Completed data splitting, but may want to skip the second split in favor of 5 cross-fold validation. Need to finishing working on torch.dataset. |8|
 | Jan 17th 2023| Continued working on a creating functional KNN for my transcriptomics data. Torch.dataset and data_loader is ready to be used, but KNN is a work in progress still |8|
 | Jan 18th 2023| Switched from KNN to random forest because it was easier to implement. The performance was quite bad for 10 classes. Implemented variance threshold, want to test only 2 classes first and then start on the Pytorch models |8|
+| Jan 19th 2023| Finished implementing battery of tests on KNN, adaboost, gradient boosting etc. Also made functional .py for battery and for splitting. |6|
+
 
 
 
