@@ -50,6 +50,7 @@
 | Jan 17th 2023| Continued working on a creating functional KNN for my transcriptomics data. Torch.dataset and data_loader is ready to be used, but KNN is a work in progress still |8|
 | Jan 18th 2023| Switched from KNN to random forest because it was easier to implement. The performance was quite bad for 10 classes. Implemented variance threshold, want to test only 2 classes first and then start on the Pytorch models |8|
 | Jan 19th 2023| Finished implementing battery of tests on KNN, adaboost, gradient boosting etc. Also made functional .py for battery and for splitting. |6|
+| Jan 23th 2023| MMM. Finished commenting all of the code. Spent a large portion of my time trying to figure out why my Github hasn't been updated the last two weeks. I am now six commits ahead because a large file (the pickle of the random forest) was too large for Github to handle. Attempts to remove have failed. Spent time learning about github rebasing/committing etc. Need to continue tomorrow morning, then spent 2 hours on using VS code debugging.|9|
 
 
 
