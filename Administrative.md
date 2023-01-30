@@ -55,6 +55,8 @@
 | Jan 25th 2023| Took time to dubbelcheck that my Github is working. Then spent time understanding how breakpoints in VSCode work. It was an old software problem that made it not show up before. Then worked on implementing simple ML taken from complementarity. Mostly finished, just have to test my way forward now to see it function.|8|
 | Jan 26th 2023| Functional SimpleNN. Performance still not good. Working on implementing ResNet and Tabnet, and perhaps after that normalization and variance thresholding. Tomorrow going to work on implementing all three compounds together.|8|
 | Jan 27th 2023| Functioning tabnet and 1D CNN. Performance still not good. Next steps is implementing weighting, voting of both simpler models and more complex. Try to finish this during the weekend.|5|
+| Jan 30th 2023| MMM. Helped Ola with his challenge relating to figuring out how to use CRISPR induced gene knockout in his grant writing. Didn't really work out. Also implemented an ensemble method that is functional, but does not increase accuracy. Tomorrow, going to work on implementing with Simple NN, 1D CNN and tabnet|8|
+
 
 
 
