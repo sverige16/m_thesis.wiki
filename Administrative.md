@@ -56,7 +56,9 @@
 | Jan 26th 2023| Functional SimpleNN. Performance still not good. Working on implementing ResNet and Tabnet, and perhaps after that normalization and variance thresholding. Tomorrow going to work on implementing all three compounds together.|8|
 | Jan 27th 2023| Functioning tabnet and 1D CNN. Performance still not good. Next steps is implementing weighting, voting of both simpler models and more complex. Try to finish this during the weekend.|5|
 | Jan 30th 2023| MMM. Helped Ola with his challenge relating to figuring out how to use CRISPR induced gene knockout in his grant writing. Didn't really work out. Also implemented an ensemble method that is functional, but does not increase accuracy. Tomorrow, going to work on implementing with Simple NN, 1D CNN and tabnet|8|
-| Jan 31th 2023| Implemented mode,s with Simple NN, 1D CNN and tabnet together and weighted arbitrarily. Did not help performance. Tomorrow implementing individual models given pre-split to see if Simple NN could add something to the performance.|8|
+| Jan 31th 2023| Implemented mode,s with Simple NN, 1D CNN and tabnet together and weighted arbitrarily. Did not help performance. Tomorrow implementing individual models given pre-split to see if Simple NN could add something to the performance.|7|
+| Feb 1st 2023| Creating a csv that is associated with a compound and where a compound name and plate id can get me the correct path. Need to do this because I am not using one of the 10 MoAs that Tian has used. Signed for a systems biology/-omics course next week.|7.5|
+
 
 
 
