@@ -58,6 +58,10 @@
 | Jan 30th 2023| MMM. Helped Ola with his challenge relating to figuring out how to use CRISPR induced gene knockout in his grant writing. Didn't really work out. Also implemented an ensemble method that is functional, but does not increase accuracy. Tomorrow, going to work on implementing with Simple NN, 1D CNN and tabnet|8|
 | Jan 31th 2023| Implemented mode,s with Simple NN, 1D CNN and tabnet together and weighted arbitrarily. Did not help performance. Tomorrow implementing individual models given pre-split to see if Simple NN could add something to the performance.|7|
 | Feb 1st 2023| Creating a csv that is associated with a compound and where a compound name and plate id can get me the correct path. Need to do this because I am not using one of the 10 MoAs that Tian has used. Signed for a systems biology/-omics course next week.|7.5|
+| Feb 2nd 2023| Wrote to Carolina Wälhby about time for my MSc thesis presentation, signed up for halftime presentation. Wrote on my half time presentation results|9|
+| Feb 3rd 2023| Fixed function that allows me to create paths for all of the pictures of a single site in a single row. Tidied up data folder with READMEs|9|
+
+
 
 
 
