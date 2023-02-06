@@ -61,6 +61,9 @@
 | Feb 2nd 2023| Wrote to Carolina Wälhby about time for my MSc thesis presentation, signed up for halftime presentation. Wrote on my half time presentation results|9|
 | Feb 3rd 2023| Fixed function that allows me to create paths for all of the pictures of a single site in a single row. Tidied up data folder with READMEs|9|
 | Feb 5th 2023| Worked on my half-time presentation, primarily focusing on creating figures using biorender|3|
+| Feb 6th 2023| Worked on doing a script that could take csv files where the files have already been split into train and test. Also, have everything organized with final presentation except for me being an opponent to somebody.|7|
+
+
 
 
 
