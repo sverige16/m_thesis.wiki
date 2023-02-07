@@ -62,6 +62,8 @@
 | Feb 3rd 2023| Fixed function that allows me to create paths for all of the pictures of a single site in a single row. Tidied up data folder with READMEs|9|
 | Feb 5th 2023| Worked on my half-time presentation, primarily focusing on creating figures using biorender|3|
 | Feb 6th 2023| Worked on doing a script that could take csv files where the files have already been split into train and test. Also, have everything organized with final presentation except for me being an opponent to somebody.|7|
+| Feb 7th 2023| Finished Chemical strcuture that takes files that have already been split. I have CP as well that essentially works, but don't have a GPU available so can't run it. Also adapted the dmso from Phil to process mine, but takes a long time without a GPU. |9|
+
 
 
 
