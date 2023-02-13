@@ -64,7 +64,7 @@
 | Feb 6th 2023| Worked on doing a script that could take csv files where the files have already been split into train and test. Also, have everything organized with final presentation except for me being an opponent to somebody.|7|
 | Feb 7th 2023| Finished Chemical strcuture that takes files that have already been split. I have CP as well that essentially works, but don't have a GPU available so can't run it. Also adapted the dmso from Phil to process mine, but takes a long time without a GPU. |9|
 | Feb 8-10th 2023| Attended course on Omics Integration and Systems Biology for three days. Learned many things to try that I could try in order to improve my transcriptomic model. Plan was created to do this. Also had half-time report with examiner and project coordinator. Went well, probably a bit too long. Have to email them with an update if I decide to move away from the transcriptomics data. |26|
-| Feb 11th 2023|||
+| Feb 13th 2023|MMM. Fixed so that PCA and UMAP worked. Realized that I had shuffled my two groups, making it impossible to separate them. Now have proved that some separation can occur, especailly two classes, but still not great. A lot of difficulty with updating my pipeline.|8.5|
 
 
 
