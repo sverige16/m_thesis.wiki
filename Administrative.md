@@ -65,6 +65,7 @@
 | Feb 7th 2023| Finished Chemical strcuture that takes files that have already been split. I have CP as well that essentially works, but don't have a GPU available so can't run it. Also adapted the dmso from Phil to process mine, but takes a long time without a GPU. |9|
 | Feb 8-10th 2023| Attended course on Omics Integration and Systems Biology for three days. Learned many things to try that I could try in order to improve my transcriptomic model. Plan was created to do this. Also had half-time report with examiner and project coordinator. Went well, probably a bit too long. Have to email them with an update if I decide to move away from the transcriptomics data. |26|
 | Feb 13th 2023|MMM. Fixed so that PCA and UMAP worked. Realized that I had shuffled my two groups, making it impossible to separate them. Now have proved that some separation can occur, especailly two classes, but still not great. A lot of difficulty with updating my pipeline.|8.5|
+| Feb 14th 2023| Fixed so that neptune.ai can keep track of hyperparameters and images. Also fixed so that I can run machine learning models to do predictions now with correct association between features and labels.|8|
 
 
 
