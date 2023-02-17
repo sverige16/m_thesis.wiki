@@ -67,6 +67,7 @@
 | Feb 13th 2023|MMM. Fixed so that PCA and UMAP worked. Realized that I had shuffled my two groups, making it impossible to separate them. Now have proved that some separation can occur, especailly two classes, but still not great. A lot of difficulty with updating my pipeline.|8.5|
 | Feb 14th 2023| Fixed so that neptune.ai can keep track of hyperparameters and images. Also fixed so that I can run machine learning models to do predictions now with correct association between features and labels.|8|
 | Feb 15th 2023| Fixed so that neptune.ai can keep track of hyperparameters and images when I am testing different hyperparameters in the ML_battery. Running predictions smoothly now, with much better results than previously. Keeping track of classification info as well as produces saved confusion matrix. Need to fix the 1D CNN and SimpleNN as well and see how their performance is.|8|
+| Feb 17th 2023| Neptuna.ai can keep track of hyperparameters in my 1D CNN and Simple NN. Experimented with using Optuna.ai to do hyperparameter optimization, and it worked quite well. Now need to do with all relevant algorithms for optimization. Hopefully should be done completely by wednesday. Then can integrate and work on joint models.|8|
 
 
 
