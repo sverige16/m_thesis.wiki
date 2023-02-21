@@ -69,6 +69,7 @@
 | Feb 15th 2023| Fixed so that neptune.ai can keep track of hyperparameters and images when I am testing different hyperparameters in the ML_battery. Running predictions smoothly now, with much better results than previously. Keeping track of classification info as well as produces saved confusion matrix. Need to fix the 1D CNN and SimpleNN as well and see how their performance is.|8|
 | Feb 17th 2023| Neptuna.ai can keep track of hyperparameters in my 1D CNN and Simple NN. Experimented with using Optuna.ai to do hyperparameter optimization, and it worked quite well. Now need to do with all relevant algorithms for optimization. Hopefully should be done completely by wednesday. Then can integrate and work on joint models.|8|
 | Feb 20th 2023| MMM. Neptune.ai and Optuna.ai is up and running. Should be done with hyperparameterizing everything for 2 classes, except for tabnet, which keeps failing when I try to optimize. Worked on final report and summarizing what I have been doing with the transcriptomics part so far. Also added README files.|8.5|
+| Feb 21st 2023| Finished Optuna.ai for 1DCNN and simpleNN, including testing different numbers of layers for SimpleNN. Also, fixed it so that I will have all the specs necessary to normalize images, and fixed the script using EffectiveNet so that I can simply run it once I have dmso specs. Sent all 1DCNN, simpleNN, and rest of pre-processing testing to be done overnight. |8.5|
 
 
 
