@@ -71,7 +71,8 @@
 | Feb 20th 2023| MMM. Neptune.ai and Optuna.ai is up and running. Should be done with hyperparameterizing everything for 2 classes, except for tabnet, which keeps failing when I try to optimize. Worked on final report and summarizing what I have been doing with the transcriptomics part so far. Also added README files.|8.5|
 | Feb 21st 2023| Finished Optuna.ai for 1DCNN and simpleNN, including testing different numbers of layers for SimpleNN. Also, fixed it so that I will have all the specs necessary to normalize images, and fixed the script using EffectiveNet so that I can simply run it once I have dmso specs. Sent all 1DCNN, simpleNN, and rest of pre-processing testing to be done overnight. |8.5|
 | Feb 22nd 2023| Fixed stratified k fold for splitting 5 times. Finished running optuna for simpleNN and 1DCNN as well as optuna for different preprocessing and hyperparameters for 2 classes.|9|
-| Feb 23rd 2023| Tried to fix getting DMSO stats. For some reason just suddenly gets killed. Implemented a 5 way split, need to convert into python when it works for all compounds. Then need to implement a script that allows it run all 5 get answers.  |8|
+| Feb 23rd 2023| Tried to fix getting DMSO stats. For some reason just suddenly gets killed. Implemented a 5 way split, need to convert into python when it works for all compounds. Then need to implement a script that allows it run all 5 get answers.  |8.5|
+| Feb 24th 2023| Finished adding early stopping to 1DCNN and SimpleNN. Completed 5 way splitting document, but ML_battery not ready to handle yet. Fixed dmso problem by keeping track of mean and std continuously. Have not finished the 5 way splitting that also records what we get every time we do that. Can work on debugging code for images once that csv has been produced. 7.5|
 
 
 
