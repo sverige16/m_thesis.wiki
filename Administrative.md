@@ -77,7 +77,8 @@
 | Feb 28th 2023| Sick |2|
 | Feb 29th 2023| Worked on getting my cell painting to work with normalization, and to get my cell painting to work. Sent models to train overnight. |8.5|
 | March 1st 2023| Talked to Phil about next steps, and it seems pretty clear. Fixed it so that my Tomics models works and that they save to Neptune.ai, as well as my Cell Painting Normalized model. |7.5|
-| March 2nd 2023| Finished fixing EfficientNet, SimpleNN and 1DCNN so that they save to neptune. Also save functions like for visualization that I am using again and again into a single helper file so I don't have versioning errors. Also working on making DeepInsight work. Still a work in progress. Tomorrow need to finish up DeepInsigt, and then start working on combining, assessing on all ten. |7.5|
+| March 2nd 2023| Finished fixing EfficientNet, SimpleNN and 1DCNN so that they save to neptune. Also save functions like for visualization that I am using again and again into a single helper file so I don't have versioning errors. Also working on making DeepInsight work. Still a work in progress. Tomorrow need to finish up DeepInsight, and then start working on combining, assessing on all ten. |7.5|
+| March 3rd 2023| Fixed so that chemical structure and pictures can take the stratified fold. Working on incorporating cell name, which will be one-hot encoded. Extraction works, implementation not yet. Need to add test and finish Deepinsight. No headway because I do a fit on the entire dataset because it is too big. |7.5|
 
 
 
