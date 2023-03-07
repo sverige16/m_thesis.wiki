@@ -79,6 +79,7 @@
 | March 1st 2023| Talked to Phil about next steps, and it seems pretty clear. Fixed it so that my Tomics models works and that they save to Neptune.ai, as well as my Cell Painting Normalized model. |7.5|
 | March 2nd 2023| Finished fixing EfficientNet, SimpleNN and 1DCNN so that they save to neptune. Also save functions like for visualization that I am using again and again into a single helper file so I don't have versioning errors. Also working on making DeepInsight work. Still a work in progress. Tomorrow need to finish up DeepInsight, and then start working on combining, assessing on all ten. |7.5|
 | March 3rd 2023| Fixed so that chemical structure and pictures can take the stratified fold. Working on incorporating cell name, which will be one-hot encoded. Extraction works, implementation not yet. Need to add test and finish Deepinsight. No headway because I do a fit on the entire dataset because it is too big. |7.5|
+| Mar 6th 2023| Adjusted the K-fold splitting so that we distinguish at the compound level, and that the Stratified K-fold actually works.  Got the SimpleNN to work with cell line as input to work, along with adding test set. Finished so that CP  and Chem Struct could take the stratified K-folds. |8.5|
 
 
 
