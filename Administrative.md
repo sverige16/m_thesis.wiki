@@ -82,6 +82,11 @@
 | Mar 6th 2023| Adjusted the K-fold splitting so that we distinguish at the compound level, and that the Stratified K-fold actually works.  Got the SimpleNN to work with cell line as input to work, along with adding test set. Finished so that CP  and Chem Struct could take the stratified K-folds. |8.5|
 | Mar 7th 2023| Working on getting answers to how well my individual models are doing, including with and without cell lines. Sent a whole bevy in to get tested, we will see if they work. Started working on DeepInsight, but getting strange values for the pre-processing steps. Many many nan values, need to investigate where these come from. |8.5|
 | Mar 8th 2023| Working on a way to convert tabular data to image data. First tried with deepinsight, but didn't really work. Now trying IGTD, which is supposedly a better version, but having trouble with the actual creation of the pictures. Other than that, fixed Simple_NN and Simple_NN + Cell line. After I have my three models, going to start putting it together to see how the models work. |8.5|
+| Mar 9th 2023| Tested various versions with different parameters of DeepInsight. Got some pretty decent results, can definently include in my analyses. Currently working on IGTD, because that would be a novel application that hasn't been used in this setting, specifically Kaggle Competition. Once that is finished, finished with the algorithms tested. |8.5|
+
+
+
+
 
 
 
