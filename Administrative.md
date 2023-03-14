@@ -84,6 +84,8 @@
 | Mar 8th 2023| Working on a way to convert tabular data to image data. First tried with deepinsight, but didn't really work. Now trying IGTD, which is supposedly a better version, but having trouble with the actual creation of the pictures. Other than that, fixed Simple_NN and Simple_NN + Cell line. After I have my three models, going to start putting it together to see how the models work. |8.5|
 | Mar 9th 2023| Tested various versions with different parameters of DeepInsight. Got some pretty decent results, can definently include in my analyses. Currently working on IGTD, because that would be a novel application that hasn't been used in this setting, specifically Kaggle Competition. Once that is finished, finished with the algorithms tested. |8.5|
 | Mar 13th 2023| Got IGTD to work, but the results have not been the best. Have tried different hyperparameters (batch normalization etc), but not with a whole bunch of success. Should probably optuna it. But first, combine the various models and see if a synergistic effect is found tomorrow. Then fix optuna and run it overnight along with the image models. |8.5|
+| Mar 14th 2023| Worked on combining chemical structure and deepinsight models into a joint model. Tested IGTD with pearson as well, and it didn't work well compared to DeepInsight. Taking much longer than I thought it would. |8.5|
+
 
 
 
