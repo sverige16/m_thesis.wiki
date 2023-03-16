@@ -86,6 +86,8 @@
 | Mar 13th 2023| Got IGTD to work, but the results have not been the best. Have tried different hyperparameters (batch normalization etc), but not with a whole bunch of success. Should probably optuna it. But first, combine the various models and see if a synergistic effect is found tomorrow. Then fix optuna and run it overnight along with the image models. |8.5|
 | Mar 14th 2023| Worked on combining chemical structure and deepinsight models into a joint model. Tested IGTD with pearson as well, and it didn't work well compared to DeepInsight. Taking much longer than I thought it would. |8.5|
 | Mar 15th 2023|Meeting with Phil where we went through how we were going to pair CP and transcriptomic profiles. Also wants me to go through step by step what happens when we remove dosages outside of a specific range/non-similar cell lines. Discussed how to handle enantiomers, and the whether or not morgon fingerprints that take sterochemistry into consideration. Problems with running tian10 and the fact that I get faulty moas as well, which need to be fixed.  |8|
+| Mar 16th 2023| Worked on creating diagrams in drawio so that I can have a good understanding about how the various files I used are related to each other if I need to fix batch id. Fixed Erik_efficient_net to take Tian10 and checking to see if it is working like it is supposed to. In the processing of fixing pre-processing from comments given by Phil. |8|
+
 
 
 
