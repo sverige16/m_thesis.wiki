@@ -88,6 +88,8 @@
 | Mar 15th 2023| Meeting with Phil where we went through how we were going to pair CP and transcriptomic profiles. Also wants me to go through step by step what happens when we remove dosages outside of a specific range/non-similar cell lines. Discussed how to handle enantiomers, and the whether or not morgon fingerprints that take sterochemistry into consideration. Problems with running tian10 and the fact that I get faulty moas as well, which need to be fixed.  |9|
 | Mar 16th 2023| Worked on creating diagrams in drawio so that I can have a good understanding about how the various files I used are related to each other if I need to fix batch id. Fixed Erik_efficient_net to take Tian10 and checking to see if it is working like it is supposed to. In the processing of fixing pre-processing from comments given by Phil. |9|
 | Mar 17th 2023| Edited the helper functions to make them as general and flexible as possible, allowing for pre-processing and minimizing copy-pasting code as much as possible. Worked on trying to solidify into and then use os.path.  Running UMAP/PCA on non-processed data still not working yet, but Cell Line Analysis correlation is, however not the compound clustering within an MoA yet. |6|
+| Mar 20th 2023| Figured out how to do PCA/UMAP to see if compounds cluster within a single MoA. Managed to get the labels on all of the graphs as well. In the process of creating functions which would allow me to test how normalization/restricting cell lines etc. would have for an impact on the ability to make differences. |8.5|
+
 
 
 
