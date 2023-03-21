@@ -89,6 +89,7 @@
 | Mar 16th 2023| Worked on creating diagrams in drawio so that I can have a good understanding about how the various files I used are related to each other if I need to fix batch id. Fixed Erik_efficient_net to take Tian10 and checking to see if it is working like it is supposed to. In the processing of fixing pre-processing from comments given by Phil. |9|
 | Mar 17th 2023| Edited the helper functions to make them as general and flexible as possible, allowing for pre-processing and minimizing copy-pasting code as much as possible. Worked on trying to solidify into and then use os.path.  Running UMAP/PCA on non-processed data still not working yet, but Cell Line Analysis correlation is, however not the compound clustering within an MoA yet. |6|
 | Mar 20th 2023| Figured out how to do PCA/UMAP to see if compounds cluster within a single MoA. Managed to get the labels on all of the graphs as well. In the process of creating functions which would allow me to test how normalization/restricting cell lines etc. would have for an impact on the ability to make differences. |8.5|
+| Mar 21st 2023|Converted PCA/UMAP to a python script. Converted looking at compounds lost given dosage, high quality vs low quality splits and cell lines chosen to a python file. Then implemented removing splitting after having taken away low quality splits and ran through UMAP. Tomorrow (1. adjust prediction methods in order to ass if hq is better, 2. fix batch id 3. continue putting together models 4. check image normalization) |8.5|
 
 
 
