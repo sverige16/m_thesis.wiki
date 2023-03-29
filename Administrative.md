@@ -93,6 +93,10 @@
 | Mar 22st 2023| 1. adjusted prediction methods in order to run high quality and dosage restricted transcriptomic profiles. It didn't change anything significantly. 2. Fixed so that my classification breakdown and confusion matrix has labels that allow me to compare to the UMAP. 3. Implemented feature extraction followed by fine tuning for the compound model that works. Need to do for the other three models. 4. Ran all these models with hq, since that is the one that works currently.  |8.5|
 | Mar 27thst 2023| Tyring to understand where the discrepancies between one function that finds the number of cmpds and profiles are different from another. I think it has something to do with the enantiomers (matches compounds), but when I try to fix it, it is still off.  |8.5|
 | Mar 28th 2023| 1. Found the discrepancies between the two ways to look at the techniques, caused by adding interval [0, 100] in one and not the other (probably a number of blanks for dosage) 2. Looked at Ovidiu's presentation. 3.  Put together all of the models and also allowing for feature extraction followed by fintuning. Work on presentation tomorrow, including creating figures.march 2 |8.5|
+| Mar 29th 2023| Worked on project presentation. For tomorrow, need to fix up powerpoint, including finishing up where clue data comes from as well finishing getting enough results, turning into a bargraph and go through it once.|5.5|
+
+
+
 
 
 
