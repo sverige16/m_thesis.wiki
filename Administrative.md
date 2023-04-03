@@ -95,7 +95,7 @@
 | Mar 28th 2023| 1. Found the discrepancies between the two ways to look at the techniques, caused by adding interval [0, 100] in one and not the other (probably a number of blanks for dosage) 2. Looked at Ovidiu's presentation. 3.  Put together all of the models and also allowing for feature extraction followed by fintuning. Work on presentation tomorrow, including creating figures.march 2 |8.5|
 | Mar 29th 2023| Worked on project presentation. For tomorrow, need to fix up powerpoint, including finishing up where clue data comes from as well finishing getting enough results, turning into a bargraph and go through it once.|5.5|
 | Mar 30th 2023| Practiced powerpoint presentation several times for the halftime presentation. Saying goodbye to Ovidiu, looking and doing my half time presentation|6|
-| April 3rd 2023| Working on the following: 1. label smoothing: testing making the model less confident by distributing hard label across a soft label. Used a next generation version and improved F1 score by 7% in the chemical compounds model. Need to test this in the cell painting, as well as check why normalization is so bad. 2. Testing different loss functions, it seems to make a difference.|6|
+| April 3rd 2023| Working on the following: 1. label smoothing: testing making the model less confident by distributing hard label across a soft label. Used a next generation version and improved F1 score by 7% in the chemical compounds model. Need to test this in the cell painting, as well as check why normalization is so bad. 2. Testing different loss functions, it seems to make a difference.|8|
 
 
 
