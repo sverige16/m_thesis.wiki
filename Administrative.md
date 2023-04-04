@@ -96,6 +96,9 @@
 | Mar 29th 2023| Worked on project presentation. For tomorrow, need to fix up powerpoint, including finishing up where clue data comes from as well finishing getting enough results, turning into a bargraph and go through it once.|5.5|
 | Mar 30th 2023| Practiced powerpoint presentation several times for the halftime presentation. Saying goodbye to Ovidiu, looking and doing my half time presentation|6|
 | April 3rd 2023| Working on the following: 1. label smoothing: testing making the model less confident by distributing hard label across a soft label. Used a next generation version and improved F1 score by 7% in the chemical compounds model. Need to test this in the cell painting, as well as check why normalization is so bad. 2. Testing different loss functions, it seems to make a difference.|8|
+| April 4th 2023| Focused on cell painting. Tried incorporating soft labels for image normalization using technique from yesterday. Also switched around normalization so that it occurs before cutting into 256 by 256, which could improve the performance. If improved performance, will also make images larget, for example 512 by 512, and send it during the time I am traveling. Increased performance for SimpleNN, very difficult to distinguish one of the adrenergic MoAs.|8|
+
+
 
 
 
