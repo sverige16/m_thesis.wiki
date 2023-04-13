@@ -99,7 +99,9 @@
 | April 4th 2023| Focused on cell painting. Tried incorporating soft labels for image normalization using technique from yesterday. Also switched around normalization so that it occurs before cutting into 256 by 256, which could improve the performance. If improved performance, will also make images larget, for example 512 by 512, and send it during the time I am traveling. Increased performance for SimpleNN, very difficult to distinguish one of the adrenergic MoAs.|8|
 | April 5th 2023| Worked on streamlining code by creating a neptune.ai function. Also identified other places to focus on next week, including how to combine my models. Wrote on my project report.|7|
 | April 6th 2023| Worked on making my popular science article as a good rough draft. Updated other parts of the report, including the abstract and limitations of the study. An improvement on my CP model, now trying 512 by 512 followed by lower ols to 0.01 and removing L2 regularization and adapting an adjustable learning rate. |5|
-
+| April 6th 2023| Worked on making my popular science article as a good rough draft. Updated other parts of the report, including the abstract and limitations of the study. An improvement on my CP model, now trying 512 by 512 followed by lower ols to 0.01 and removing L2 regularization and adapting an adjustable learning rate. |5|'
+| April 7-12th 2023| Sent in CP models and tried to increase their performance. Nothing spectacular changed, even when I increased the pixel size, in fact the opposite which is kinda weird. Was pretty sick these last couple of days. |5|
+| April 13th 2023| 1. Created function that can automatically saving everything to neptune.ai 2. worked on function that can check normalization of cell painting 3. worked on image normalization investigation, concluded that my normalization technique got exactly the same results for specs 1, but maybe something is wrong with specs 2? Going to check performance by using my code, but only using tian 10 classes and SPECS. If results mirror his, something to do with specs2, if results don't then there might be something he is doing wrong.  |6|
 
 
 
