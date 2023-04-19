@@ -107,7 +107,7 @@
 | April 16th 2023| Worked on cleaning up my directories, moving all the trash to a new trash folder. Worked on recreate ML Battery that is updated based on the functions that I have created to make it possible to work.|5|
 | April 17th 2023| Created optuna optimizing scripts for several of my single models and run them to make sure they work correctly. Looked for one more algorithm to test and see if that would be an improvement on the ones I have currently. Created a five_way function that will allow to run five_way splits overnight.|8|
 | April 18th 2023| Worked on implementing the last single model DWTM, which is an improvement on IGTD and DeepInsight supposedly. Got a second GPU, which allows me to be constantly running my models. Started optuna optimizing 1D_CNN and SimpleNN, completely finished after running this.|9|
-| April 19th 2023| Completed figuring out how to create the images from DWTM and have sent that job. Switched optuna optimizing to maximize the validation F1 score instead of minimizing the validation score, because the results I got from doing that were pretty bad. Optuna optimized all my important algorithms except for Deepinsight, where something is going wrong and some matrix multiplication does not work.|8|
+| April 19th 2023| Completed figuring out how to create the images from DWTM and have sent that job. Switched optuna optimizing to maximize the validation F1 score instead of minimizing the validation score, because the results I got from doing that were pretty bad. Optuna optimized all my important algorithms except for Deepinsight, where something is going wrong and some matrix multiplication does not work.|9.5|
 
 
 
