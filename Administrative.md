@@ -105,6 +105,13 @@
 | April 14th 2023| Fixed erik10_8_12 and erikhq the fact that they had the wrong number of compounds (just had to run everything again). Checked number of compounds in specsv1 vs specsv2 to see if it is because I did the normalization wrong --> no, however, the problem was I was only using clue compounds, which was approximately half compared to what exists in the full tian compounds. Now running full tian10 to see if we get similar results. Offered GPU by Anders, accept it so that I be constantly running models. Now it is about optimizing models, will probably be the case that transcriptomic models with hq and dos must be used. Design function that uses all of the Cell Painting and adds transcriptomic (might be better this way, bc honestly, bc we will lose so much info from other two that maybe it can be empty if compound in GE does not exist.|9|
 | April 15th 2023| Check Tian's model with all compounds, up to 0.72 macro. Sent in Erik_all to see if improvement in performance for that as well. Cleaned up some of the scripts and updated with the new functions for neptune.ai. Also removed some directories, updated READMEs.|2|
 | April 16th 2023| Worked on cleaning up my directories, moving all the trash to a new trash folder. Worked on recreate ML Battery that is updated based on the functions that I have created to make it possible to work.|5|
+| April 17th 2023| Created optuna optimizing scripts for several of my single models and run them to make sure they work correctly. Looked for one more algorithm to test and see if that would be an improvement on the ones I have currently. Created a five_way function that will allow to run five_way splits overnight.|8|
+| April 18th 2023| Worked on implementing the last single model DWTM, which is an improvement on IGTD and DeepInsight supposedly. Got a second GPU, which allows me to be constantly running my models. Started optuna optimizing 1D_CNN and SimpleNN, completely finished after running this.|8|
+
+
+
+
+
 
 
 
