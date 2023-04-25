@@ -109,6 +109,11 @@
 | April 18th 2023| Worked on implementing the last single model DWTM, which is an improvement on IGTD and DeepInsight supposedly. Got a second GPU, which allows me to be constantly running my models. Started optuna optimizing 1D_CNN and SimpleNN, completely finished after running this.|9|
 | April 19th 2023| Completed figuring out how to create the images from DWTM and have sent that job. Switched optuna optimizing to maximize the validation F1 score instead of minimizing the validation score, because the results I got from doing that were pretty bad. Optuna optimized all my important algorithms except for Deepinsight, where something is going wrong and some matrix multiplication does not work.|9.5|
 | April 20th 2023| Wrote on the report, specifically method. Wrote down all of the models I have to run before finishing. Sent in model where I randomly sample 512 by 512 for the image classifier to see if that helps performance. Waiting to see if images are produced by DWTM|6|
+| April 21st 2023|Got DWTM to work successfully, but the performance was shit. Tried to implement Focal loss, but was unsuccessful.|6|
+| April 22nd 2023| Tried to optuna optimize using a new type of loss, Focal Loss, which is supposedly better at classifying difficult classes. Had problems with the fact that is was numerically unstable, but got it to work. Did not help.|2|
+| April 23rd 2023| Prepared my presentation for Phil for the following day with my results |1.5|
+| April 24th 2023| Had meeting with Phil about what the plan was the coming few weeks, including using potentially using Berzelius, forcing classes to be equal and starting to combine models to make them better. Implemented that for 1D CNN to if F1 score improved (it didn't). Generalizing all of my training/validation/test loops so that I can keep track of all of the different methods|6|
+
 
 
 
