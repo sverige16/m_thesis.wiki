@@ -115,6 +115,7 @@
 | April 24th 2023| Had meeting with Phil about what the plan was the coming few weeks, including using potentially using Berzelius, forcing classes to be equal and starting to combine models to make them better. Implemented that for 1D CNN to if F1 score improved (it didn't). Generalizing all of my training/validation/test loops so that I can keep track of all of the different methods|9|
 | April 25th 2023| Investigated class weights and found that the distributions across train, valid and test sets aren't equal. Also seems that I have been misusing the class weights feature, which I think I fixed. I am now checking to see if it does a better job now. Also fixing code so that all of the loops are standardized and in Erik_all_helper_functions.py. In the process of fixing CP_CS and then testing to see if it works tomorow|9|
 | April 26th 2023| Worked on making adaptable training, validation and test loops. In the process of working of getting it to work, once that is done can start just doing models after models and also using berzelius. Set up meeting with Apollidon and Jordi/Ola. Had interview at four with SVA|6|
+| April 27th 2023| Made adaptable loops that can also take control learning rate scheduler and early_stopper. All fixed so that all data checks are functions, then applying it to almost all of my scripts. Now have functional CP_CS model, have to figure how I what I am going to do with my GE involved models. Running four of them today, fixing the rest of my models tomorrow morning.|7|
 
 
 
