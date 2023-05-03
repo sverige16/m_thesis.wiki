@@ -117,6 +117,10 @@
 | April 26th 2023| Worked on making adaptable training, validation and test loops. In the process of working of getting it to work, once that is done can start just doing models after models and also using berzelius. Set up meeting with Apollidon and Jordi/Ola. Had interview at four with SVA|6|
 | April 27th 2023| Made adaptable loops that can also take control learning rate scheduler and early_stopper. All fixed so that all data checks are functions, then applying it to almost all of my scripts. Now have functional CP_CS model, have to figure how I what I am going to do with my GE involved models. Running four of them today, fixing the rest of my models tomorrow morning.|7|
 | April 28th 2023| Fixed all models except for the combined ones with gene expression. Running all of the single models and taking the highest f1 Score, including random weights as well. Not looking good.|2.5|
+| April 29th 2023| Running models over the weekend, checking performance|1.5|
+| May 1st 2023| Fixed class weights so they now work properly. Can now handle both lowest validation loss and highest f1 score.|6|
+| May 2nd 2023| Fixed DeepInsight so that it is functional again. Prepared all of the transcriptomic profile individual models to be ready to be optuna optimized. Very promising initial results. Added an sqlite storage container which contains all of the results and the resulting parameters. This allows all results to be saved so that if it suddenly stops, the run isn't lost.|10|
+| May 3rd 2023| Have got the results from all the optuna optimized models!! Checked to see if fol0 works. Beginning to implement 5 fold tests, although some challenges with DWTM and IGTD since there is a preparation step. |8|
 
 
 
