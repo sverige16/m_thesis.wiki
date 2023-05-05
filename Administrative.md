@@ -121,6 +121,8 @@
 | May 1st 2023| Fixed class weights so they now work properly. Can now handle both lowest validation loss and highest f1 score.|6|
 | May 2nd 2023| Fixed DeepInsight so that it is functional again. Prepared all of the transcriptomic profile individual models to be ready to be optuna optimized. Very promising initial results. Added an sqlite storage container which contains all of the results and the resulting parameters. This allows all results to be saved so that if it suddenly stops, the run isn't lost.|10|
 | May 3rd 2023| Have got the results from all the optuna optimized models!! Checked to see if fol0 works. Beginning to implement 5 fold tests, although some challenges with DWTM and IGTD since there is a preparation step. |8|
+| May 4th 2023| Got all single models finished except for Cell Painting and have the results for all five folds. Got it so that I can get the correct indices for IGTD and DWTM images. |10|
+| May 5th 2023| Lost GPUS, but finished up IGTD and DWTM. Worked on prepping my data and scripts so that it can run on UPPMAX. Create box-plot graphs showing macro-F1 scores. Goals for the weekend. Find the optimal Efficient Net, then run all 5 folds. Next week, combine all of the models and do single folds. Once reasonable results are obtained, run rest of folds. |8|
 
 
 
