@@ -123,6 +123,9 @@
 | May 3rd 2023| Have got the results from all the optuna optimized models!! Checked to see if fol0 works. Beginning to implement 5 fold tests, although some challenges with DWTM and IGTD since there is a preparation step. |8|
 | May 4th 2023| Got all single models finished except for Cell Painting and have the results for all five folds. Got it so that I can get the correct indices for IGTD and DWTM images. |10|
 | May 5th 2023| Lost GPUS, but finished up IGTD and DWTM. Worked on prepping my data and scripts so that it can run on UPPMAX. Create box-plot graphs showing macro-F1 scores. Goals for the weekend. Find the optimal Efficient Net, then run all 5 folds. Next week, combine all of the models and do single folds. Once reasonable results are obtained, run rest of folds. |8|
+| May 6th 2023| Finished up prepping my scripts for UPPMAX all relevant info is uploaded for Cell Painting. However, GPU not functional for some reason. |6|
+| May 7th 2023|Tried to figure out why GPU didn't work, didn't figure it out. |2|
+| May 8th 2023| Worked on making my graphs pretty using plotly. Worked on getting my GPU working on UPPMAX, but my cuda version wasn't updated to the power that existed on UPPMAX. Anders and I went back and forth, working on it. Wrote on my presentation, it is coming along fine. Introduced Apollidon to Ola, they seemed to have a good discussion. |8|
 
 
 
