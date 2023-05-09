@@ -126,7 +126,7 @@
 | May 6th 2023| Finished up prepping my scripts for UPPMAX all relevant info is uploaded for Cell Painting. However, GPU not functional for some reason. |6|
 | May 7th 2023|Tried to figure out why GPU didn't work, didn't figure it out. |2|
 | May 8th 2023| Worked on making my graphs pretty using plotly. Worked on getting my GPU working on UPPMAX, but my cuda version wasn't updated to the power that existed on UPPMAX. Anders and I went back and forth, working on it. Wrote on my presentation, it is coming along fine. Introduced Apollidon to Ola, they seemed to have a good discussion. |8|
-
+| May 9th 2023| Finally GPU to work, optuna optimizing Cell Painting model, it should be finished by tomorrow. Starting to combine models tomorrow and hopefully finish combining all models by Thursday. Finished all rough draft figures that come from data exploration and cleaned all tomic/data_init scripts up except for the imports. Made confusion matrices nicer and wrote on the report.|8|
 
 
 
