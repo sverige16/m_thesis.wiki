@@ -128,7 +128,7 @@
 | May 8th 2023| Worked on making my graphs pretty using plotly. Worked on getting my GPU working on UPPMAX, but my cuda version wasn't updated to the power that existed on UPPMAX. Anders and I went back and forth, working on it. Wrote on my presentation, it is coming along fine. Introduced Apollidon to Ola, they seemed to have a good discussion. |8|
 | May 9th 2023| Finally GPU to work, optuna optimizing Cell Painting model, it should be finished by tomorrow. Starting to combine models tomorrow and hopefully finish combining all models by Thursday. Finished all rough draft figures that come from data exploration and cleaned all tomic/data_init scripts up except for the imports. Made confusion matrices nicer and wrote on the report.|8|
 | May 10th 2023| Finished getting all of the CP models across the folds. The results look reasonable. Worked on prepping data tables for explaining the fold data. Working on updating the code for the combinations, but taking a bit longer than expected given that I changed algorithms. Should make it into. Also wrote on the report. Finish all combinations tomorrow, do some testing on optimal lengths of time, maybe optuna it?? Finish up all data on Friday. |6|
-
+| May 11th 2023| Worked on fixing all of the combinations of code, still have a couple left. Worked on cleaning up repositories and fixing python script names. Also working on optuna scripts to optimize combination performance. Ran SimpleNN because realized that there was a mistake and that I rand the same multiple times. |9.5|
 
 
 
