@@ -130,6 +130,13 @@
 | May 10th 2023| Finished getting all of the CP models across the folds. The results look reasonable. Worked on prepping data tables for explaining the fold data. Working on updating the code for the combinations, but taking a bit longer than expected given that I changed algorithms. Should make it into. Also wrote on the report. Finish all combinations tomorrow, do some testing on optimal lengths of time, maybe optuna it?? Finish up all data on Friday. |6|
 | May 11th 2023| Worked on fixing all of the combinations of code, still have a couple left. Worked on cleaning up repositories and fixing python script names. Also working on optuna scripts to optimize combination performance. Ran SimpleNN because realized that there was a mistake and that I rand the same multiple times. |9.5|
 | May 12th 2023| Fixed problem with Gene Expression and CS combination. A warning was for some reason throwing an error. Fixed it by using try and except and having the exact same code. Now fixing code in order to run it on my local computer and neptune optimzing both feature extraction and fine tuning. Adding checks to make sure that this everything is reasonable.|9.5|
+| May 13th 2023| Coding most of the day to get optuna to work. Writing on the report. |9|
+| May 14th 2023| Coding most of the day on getting optuna to work. Writing on the report|8.5|
+| May 14th 2023| All optuna code is functional and running. Initial results seemed good, but cannot recreate them today. All of them running now, working tomorrow to see if they work.
+Today: Finish rough draft of introduction
+Tomorrow: Finish getting result from models, all graphs, data tables (images per moa), materials
+Day After: Single model, joint model conclusion
+|8+|
 
 
 
