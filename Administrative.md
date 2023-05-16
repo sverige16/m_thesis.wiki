@@ -132,12 +132,8 @@
 | May 12th 2023| Fixed problem with Gene Expression and CS combination. A warning was for some reason throwing an error. Fixed it by using try and except and having the exact same code. Now fixing code in order to run it on my local computer and neptune optimzing both feature extraction and fine tuning. Adding checks to make sure that this everything is reasonable.|9.5|
 | May 13th 2023| Coding most of the day to get optuna to work. Writing on the report. |9|
 | May 14th 2023| Coding most of the day on getting optuna to work. Writing on the report|8.5|
-| May 14th 2023| All optuna code is functional and running. Initial results seemed good, but cannot recreate them today. All of them running now, working tomorrow to see if they work.
-Today: Finish rough draft of introduction
-Tomorrow: Finish getting result from models, all graphs, data tables (images per moa), materials
-Day After: Single model, joint model conclusion
-|8+|
-
+| May 14th 2023| All optuna code is functional and running. Initial results seemed good, but cannot recreate them today. All of them running now, working tomorrow to see if they work. Today: Finish rough draft of introduction Tomorrow: Finish getting result from models, all graphs, data tables (images per moa), materials.Day After: Single model, joint model conclusion |11|
+| May 15th 2023| Crisis day in which none of my optuna optimized models worked. Wildly overfitted the validation set. Now only looking to optimize on the validation set based on feature extraction. Also attempting soft voting as well to have something if that doesn't work. Tomorrow I will check the models and just accept if they suck or not. Need to start writing on my report. |8.5|
 
 
 
