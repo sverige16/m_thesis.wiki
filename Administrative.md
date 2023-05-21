@@ -134,6 +134,12 @@
 | May 14th 2023| Coding most of the day on getting optuna to work. Writing on the report|8.5|
 | May 14th 2023| All optuna code is functional and running. Initial results seemed good, but cannot recreate them today. All of them running now, working tomorrow to see if they work. Today: Finish rough draft of introduction Tomorrow: Finish getting result from models, all graphs, data tables (images per moa), materials.Day After: Single model, joint model conclusion |11|
 | May 15th 2023| Crisis day in which none of my optuna optimized models worked. Wildly overfitted the validation set. Now only looking to optimize on the validation set based on feature extraction. Also attempting soft voting as well to have something if that doesn't work. Tomorrow I will check the models and just accept if they suck or not. Need to start writing on my report. |8.5|
+| May 16th 2023| Did optuna on feature extraction for combinations. Many issues with trying to replicate results from best results but working on it.|9|
+| May 17th 2023| Focused on cleaning up code, writing READMEs while waiting for optuna optimizations to work. | 11|
+| May 18th 2023| Troubleshooted running the final model combinations. | 9 |
+| May 19th 2023| Finished running fining optuna optimized models. Finished up cleaning up code and uploaded to pharmbio|7|
+| May 20th 2023| Wrote on the report. Worked primarily on making figures and writing on method.  |11|
+| May 21st 2023| Writing report. Finished up the method and results and worked on updating introduction (not finished).  |12|
 
 
 
