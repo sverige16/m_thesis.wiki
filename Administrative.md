@@ -140,6 +140,9 @@
 | May 19th 2023| Finished running fining optuna optimized models. Finished up cleaning up code and uploaded to pharmbio|7|
 | May 20th 2023| Wrote on the report. Worked primarily on making figures and writing on method.  |11|
 | May 21st 2023| Writing report. Finished up the method and results and worked on updating introduction (not finished).  |12|
+| May 22nd 2023| Working introduction and discussion. Should be done by today. Abstract tomorrow. |12|
+
+
 
 
 
