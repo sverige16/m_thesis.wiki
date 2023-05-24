@@ -141,6 +141,8 @@
 | May 20th 2023| Wrote on the report. Worked primarily on making figures and writing on method.  |11|
 | May 21st 2023| Writing report. Finished up the method and results and worked on updating introduction (not finished).  |12|
 | May 22nd 2023| Working introduction and discussion. Should be done by today. Abstract tomorrow. |12|
+| May 23st 2023| Finished up writing report, both main body and abstract and ethical considerations.  |12|
+| May 24nd 2023| Working on formatting and fixing tables and figures |12|
 
 
 
