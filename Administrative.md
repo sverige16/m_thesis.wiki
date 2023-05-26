@@ -143,6 +143,10 @@
 | May 22nd 2023| Working introduction and discussion. Should be done by today. Abstract tomorrow. |12|
 | May 23st 2023| Finished up writing report, both main body and abstract and ethical considerations.  |12|
 | May 24nd 2023| Working on formatting and fixing tables and figures |12|
+| May 25nd 2023| Fixed the rest of the formatting, title page and double checking that everything was like it should be |8|.
+| May 26th 2023| Working on my presentations for next thursday. |5|.
+
+
 
 
 
